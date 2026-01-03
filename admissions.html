@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions | Divisional Public School</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)),
+                url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: var(--header-height);
+        }
+
+        .step-card {
+            background: var(--bg-off-white);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--accent);
+            height: 100%;
+        }
+
+        .step-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-light);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: var(--shadow-sm);
+            border-radius: 8px;
+            overflow: hidden;
+            margin-top: 1rem;
+        }
+
+        th,
+        td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background-color: var(--primary);
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover {
+            background-color: var(--bg-off-white);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Divisional Public <span>School</span>
+            </a>
+            <div class="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="admissions.html" class="nav-link active">Admissions</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="admissions.html" class="btn btn-primary">Apply Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Join Our Community</h1>
+            <p>Your journey towards excellence starts here</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 3rem;">
+                <h4 class="text-accent uppercase">How to Apply</h4>
+                <h2>Admission Process</h2>
+            </div>
+            <div class="grid grid-cols-3 gap-4">
+                <div class="step-card fade-in-up">
+                    <span class="step-number">01</span>
+                    <h3>Registration</h3>
+                    <p class="text-muted">Fill out the online application form regarding your child's details.</p>
+                </div>
+                <div class="step-card fade-in-up" style="transition-delay: 0.1s;">
+                    <span class="step-number">02</span>
+                    <h3>Entry Test</h3>
+                    <p class="text-muted">Applicants will appear for a written test in English, Math, and Urdu.</p>
+                </div>
+                <div class="step-card fade-in-up" style="transition-delay: 0.2s;">
+                    <span class="step-number">03</span>
+                    <h3>Interview</h3>
+                    <p class="text-muted">Shortlisted candidates and parents will be invited for an interview.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-off-white">
+        <div class="container">
+            <div class="grid grid-cols-2 gap-4">
+                <div class="fade-in-up">
+                    <h2 style="margin-bottom: 2rem;">Fee Structure (2026-27)</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Grade Level</th>
+                                <th>Admission Fee</th>
+                                <th>Monthly Fee</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Playgroup - KG</td>
+                                <td>PKR 25,000</td>
+                                <td>PKR 8,000</td>
+                            </tr>
+                            <tr>
+                                <td>Grade 1 - 5</td>
+                                <td>PKR 30,000</td>
+                                <td>PKR 10,000</td>
+                            </tr>
+                            <tr>
+                                <td>Grade 6 - 8</td>
+                                <td>PKR 35,000</td>
+                                <td>PKR 12,000</td>
+                            </tr>
+                            <tr>
+                                <td>Matric / O-Level</td>
+                                <td>PKR 40,000</td>
+                                <td>PKR 15,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="text-muted" style="margin-top: 1rem; font-size: 0.9rem;">
+                        * Fees are subject to change. Scholarships available for meritorious students.
+                    </p>
+                </div>
+                <div class="fade-in-up"
+                    style="padding: 2rem; background: white; border-radius: 12px; box-shadow: var(--shadow-md);">
+                    <h3>Document Checklist</h3>
+                    <ul style="margin-top: 1.5rem;" class="text-muted">
+                        <li style="margin-bottom: 1rem;"><i class="fa-solid fa-check text-accent"
+                                style="margin-right: 10px;"></i> Birth Certificate (Copy)</li>
+                        <li style="margin-bottom: 1rem;"><i class="fa-solid fa-check text-accent"
+                                style="margin-right: 10px;"></i> 4 Passport Size Output</li>
+                        <li style="margin-bottom: 1rem;"><i class="fa-solid fa-check text-accent"
+                                style="margin-right: 10px;"></i> Previous School Leaving Certificate</li>
+                        <li style="margin-bottom: 1rem;"><i class="fa-solid fa-check text-accent"
+                                style="margin-right: 10px;"></i> Parent's CNIC Copy</li>
+                        <li style="margin-bottom: 1rem;"><i class="fa-solid fa-check text-accent"
+                                style="margin-right: 10px;"></i> Last Report Card</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary"
+                        style="margin-top: 2rem; width: 100%; text-align: center;">Proceed to Apply</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="grid grid-cols-3 footer-grid">
+                <div class="footer-brand">
+                    <h2>DPS</h2>
+                    <p style="color: rgba(255,255,255,0.7);">
+                        Dedicated to excellence in education and character building since 1970.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <ul style="color: rgba(255,255,255,0.7);">
+                        <li><i class="fa-solid fa-location-dot"></i> Layyah Road, Chowk Azam</li>
+                        <li><i class="fa-solid fa-phone"></i> +92 42 1234 5678</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@dps.edu.pk</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Divisional Public School. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
